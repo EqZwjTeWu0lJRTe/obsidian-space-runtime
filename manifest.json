@@ -1,0 +1,9 @@
+{
+	"id": "space-runtime",
+	"name": "空间运行时",
+	"version": "0.1.0",
+	"minAppVersion": "1.8.7",
+	"description": "A programmable space runtime for Obsidian. The kernel stays thin; all content grows from hot-reloadable widget scripts.",
+	"author": "lyna",
+	"isDesktopOnly": false
+}

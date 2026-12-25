@@ -1,0 +1,77 @@
+{
+	"enabled": true,
+	"gatekeeper": {
+		"baseUrl": "https://api.siliconflow.cn/v1",
+		"apiKey": "",
+		"model": "Qwen/Qwen2.5-7B-Instruct",
+		"timeoutMs": 3000,
+		"judgeInstructions": true
+	},
+	"evolve": {
+		"model": "Qwen/Qwen2.5-72B-Instruct",
+		"maxAnchorChars": 8000,
+		"maxEventChars": 3000,
+		"temperature": 0.3
+	},
+	"weights": {
+		"领域": 1,
+		"医学": 1,
+		"项目": 0.9,
+		"任务": 0.6,
+		"inbox": 0.5,
+		"日记": 0.1,
+		"归档": 0.2,
+		"资源": 0.3,
+		"home": 0
+	},
+	"defaultWeight": 0.5,
+	"writing": {
+		"minAdded": 300,
+		"majorDeletionRatio": 0.8,
+		"idleMs": 15000,
+		"minFileSeconds": 20
+	},
+	"task": {
+		"enabled": true,
+		"preflight": true,
+		"postflight": true,
+		"planTimeoutMs": 5000,
+		"summaryTimeoutMs": 2500,
+		"model": "",
+		"maxContentChars": 4000
+	},
+	"cluster": {
+		"enabled": true,
+		"useModel": true,
+		"windowSize": 3,
+		"idleMs": 300000,
+		"maxNodes": 12,
+		"minNodesForModel": 2,
+		"timeoutMs": 2500,
+		"model": "Qwen/Qwen2.5-7B-Instruct",
+		"baseUrl": "",
+		"apiKey": "",
+		"localGapMs": 300000,
+		"maxGapMs": 1800000,
+		"includeWidgetMoves": false
+	},
+	"cognition": {
+		"enabled": true,
+		"dryRun": false,
+		"triggerCount": 3,
+		"observationTasks": 3,
+		"autoRollback": true,
+		"maxReviewRounds": 2,
+		"sliceBudgetChars": 6000,
+		"promoteCount": 3,
+		"model": "Qwen/Qwen2.5-72B-Instruct",
+		"baseUrl": "",
+		"apiKey": "",
+		"temperature": 0.2,
+		"timeoutMs": 120000,
+		"maxOutputTokens": 8000,
+		"reviewCooldownMinutes": 360,
+		"profileMinTasks": 20,
+		"profileCooldownDays": 14
+	}
+}

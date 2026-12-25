@@ -1,0 +1,28 @@
+[
+  {
+    "id": "rule-mvi62fks",
+    "name": "新规则",
+    "enabled": true,
+    "space": "home",
+    "position": "right-bottom",
+    "match": {
+      "mode": "all",
+      "items": [
+        {
+          "type": "space",
+          "values": [
+            "work"
+          ],
+          "negate": false
+        }
+      ]
+    },
+    "sidebar": [
+      {
+        "space": "模板",
+        "id": "heatmap"
+      }
+    ],
+    "snippets": []
+  }
+]

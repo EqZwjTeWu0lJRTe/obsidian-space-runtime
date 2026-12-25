@@ -1,0 +1,55 @@
+{
+  "enabled": true,
+  "cooldownMs": 3600000,
+  "countdownMs": 10000,
+  "pollMs": 1000,
+  "maxSelectionChars": 4000,
+  "rules": [
+    {
+      "id": "inbox-triage",
+      "name": "收件箱整理",
+      "enabled": true,
+      "cooldownMs": 21600000,
+      "conditions": [
+        { "type": "FolderMatch", "value": "inbox" }
+      ],
+      "message": "这篇还在收件箱里。要现在整理归档吗？",
+      "prompt": "请阅读 [[{{path}}]]，判断它适合放到哪个目录，给出 2–3 个归档方案并说明理由；先不要移动文件。",
+      "buttons": [
+        { "label": "看归档建议", "prompt": "请阅读 [[{{path}}]]，判断它适合放到哪个目录，给出 2–3 个归档方案并说明理由；先不要移动文件。" },
+        { "label": "忽略", "ignore": true }
+      ]
+    },
+    {
+      "id": "long-note-outline",
+      "name": "长文提纲",
+      "enabled": true,
+      "cooldownMs": 43200000,
+      "conditions": [
+        { "type": "WordCount", "min": 1800 }
+      ],
+      "message": "这篇已超过 1800 字（约 {{wordcount}} 字）。要梳理一份提纲吗？",
+      "prompt": "请阅读 [[{{path}}]]，为它生成层级清晰的提纲，指出结构松散、重复或缺失的部分；不要改动原文。",
+      "buttons": [
+        { "label": "生成提纲", "prompt": "请阅读 [[{{path}}]]，为它生成层级清晰的提纲，指出结构松散、重复或缺失的部分；不要改动原文。" },
+        { "label": "忽略", "ignore": true }
+      ]
+    },
+    {
+      "id": "selection-helper",
+      "name": "选中文字",
+      "enabled": true,
+      "cooldownMs": 1800000,
+      "conditions": [
+        { "type": "TextSelected", "minChars": 40, "maxChars": 1500 }
+      ],
+      "message": "选中了 {{selectionLength}} 字，需要我做什么？",
+      "prompt": "请解释下面这段文字，先概括它说了什么，再指出其中的关键概念与可能的歧义：\n\n{{selection}}",
+      "buttons": [
+        { "label": "解释这段", "prompt": "请解释下面这段文字，先概括它说了什么，再指出其中的关键概念与可能的歧义：\n\n{{selection}}" },
+        { "label": "提炼要点", "prompt": "请把下面这段文字提炼成 3–5 条要点，保留原有术语与数字：\n\n{{selection}}" },
+        { "label": "忽略", "ignore": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+	"title": "周报",
+	"icon": "calendar-days",
+	"parent": "home",
+	"children": [],
+	"sidebar": {
+		"widget": null
+	},
+	"recommendedState": "写作",
+	"layout": {
+		"bitable": {
+			"x": 0,
+			"y": 0,
+			"w": 12,
+			"h": 9
+		}
+	},
+	"hidden": []
+}

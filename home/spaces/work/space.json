@@ -1,0 +1,11 @@
+{
+	"title": "工作",
+	"icon": "briefcase",
+	"parent": "home",
+	"children": [],
+	"sidebar": {
+		"widget": null
+	},
+	"layout": {},
+	"recommendedState": "work"
+}

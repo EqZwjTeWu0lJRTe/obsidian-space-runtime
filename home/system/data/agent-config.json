@@ -1,0 +1,12 @@
+{
+  "budget": {
+    "contextWindowTokens": 200000,
+    "maxWorkingTokens": 64000,
+    "bufferRatio": 0.15,
+    "keepRecentTokens": 15000
+  },
+  "memoryPack": {
+    "mode": "inject",
+    "budgetTokens": 1200
+  }
+}

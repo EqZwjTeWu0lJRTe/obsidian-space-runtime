@@ -1,0 +1,37 @@
+# vscode
+.vscode
+
+# Intellij
+*.iml
+.idea
+
+# npm
+node_modules
+
+# Exclude sourcemaps
+*.map
+
+# obsidian
+data.json
+.obsidian/
+
+# test artifacts
+tests/.out/
+
+# 本地运行时数据（把 home/ 当个人库使用时自动产生，勿提交）
+home/agent-memory/
+home/spaces/*/data.db
+home/system/checkpoints/
+home/system/tmp/
+home/system/data/agent-backups/
+home/system/data/agent-cache/
+home/system/data/agent-sessions/
+home/system/data/agent-surgery/
+home/system/data/agent-jobs.json
+home/system/data/agent-last-session.json
+home/system/data/agent-skills.json
+home/system/data/agent-tools.json
+home/system/data/passive-intent-*.json
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store

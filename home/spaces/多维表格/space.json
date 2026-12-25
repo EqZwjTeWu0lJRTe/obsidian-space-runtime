@@ -1,0 +1,16 @@
+{
+	"title": "多维表格",
+	"icon": "file",
+	"parent": "模板",
+	"children": [],
+	"layout": {
+		"bitable": {
+			"x": 0,
+			"y": 0,
+			"w": 12,
+			"h": 17
+		}
+	},
+	"locked": true,
+	"hidden": []
+}

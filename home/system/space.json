@@ -1,0 +1,50 @@
+{
+	"title": "系统",
+	"icon": "settings",
+	"parent": null,
+	"children": [],
+	"layout": {
+		"advanced-settings": {
+			"x": 0,
+			"y": 0,
+			"w": 12,
+			"h": 28
+		},
+		"agent-island": {
+			"x": 0,
+			"y": 28,
+			"w": 4,
+			"h": 3
+		},
+		"passive-intents": {
+			"x": 4,
+			"y": 28,
+			"w": 4,
+			"h": 3
+		},
+		"capabilities": {
+			"x": 0,
+			"y": 31,
+			"w": 4,
+			"h": 3
+		}
+	},
+	"hidden": [
+		"agent-settings",
+		"states",
+		"services",
+		"startup-settings",
+		"layout-settings",
+		"sidebar-settings",
+		"ai-settings",
+		"system-launcher",
+		"templates",
+		"system-links",
+		"ai-studio",
+		"context-trigger",
+		"context-settings",
+		"memory-monitor",
+		"cognition-monitor",
+		"memory-engine"
+	]
+}

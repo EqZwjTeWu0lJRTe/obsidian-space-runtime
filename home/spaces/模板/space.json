@@ -1,0 +1,82 @@
+{
+	"title": "模板",
+	"icon": "file",
+	"parent": "home",
+	"children": [
+		"多维表格"
+	],
+	"layout": {
+		"memo-stats": {
+			"x": 0,
+			"y": 0,
+			"w": 12,
+			"h": 4
+		},
+		"memo-feed": {
+			"x": 0,
+			"y": 4,
+			"w": 12,
+			"h": 11
+		},
+		"memo-composer": {
+			"x": 0,
+			"y": 15,
+			"w": 7,
+			"h": 6
+		},
+		"memo-inbox": {
+			"x": 7,
+			"y": 15,
+			"w": 5,
+			"h": 6
+		},
+		"heatmap": {
+			"x": 0,
+			"y": 21,
+			"w": 12,
+			"h": 10
+		}
+	},
+	"sidebar": {
+		"widget": null
+	},
+	"locked": true,
+	"hidden": [
+		"memos"
+	],
+	"layoutMode": "flow",
+	"flowLayout": {
+		"order": [
+			"agent-task",
+			"heatmap",
+			"memo-composer",
+			"memo-feed",
+			"memo-inbox",
+			"memo-stats",
+			"quick-memo"
+		],
+		"meta": {
+			"agent-task": {
+				"colSpan": 6
+			},
+			"heatmap": {
+				"colSpan": 6
+			},
+			"memo-composer": {
+				"colSpan": 6
+			},
+			"memo-feed": {
+				"colSpan": 6
+			},
+			"memo-inbox": {
+				"colSpan": 6
+			},
+			"memo-stats": {
+				"colSpan": 6
+			},
+			"quick-memo": {
+				"colSpan": 6
+			}
+		}
+	}
+}

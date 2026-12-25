@@ -1,0 +1,24 @@
+{
+	"title": "主页",
+	"icon": "home",
+	"parent": null,
+	"children": [
+		"work",
+		"weekly",
+		"模板"
+	],
+	"layout": {
+		"memos": {
+			"x": 0,
+			"y": 0,
+			"w": 12,
+			"h": 17
+		}
+	},
+	"locked": true,
+	"hidden": [
+		"bitable",
+		"heatmap",
+		"smart-sidebar"
+	]
+}
